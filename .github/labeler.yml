@@ -1,0 +1,60 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.md"
+          - LICENSE
+          - "docs/**/*"
+
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file:
+          - requirements.txt
+          - requirements-dev.txt
+
+publishing:
+  - changed-files:
+      - any-glob-to-any-file:
+          - check_version.py
+          - setup.py
+          - MANIFEST.in
+          - setup.cfg
+
+github-actions:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**/*"
+
+tests:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "appointment/tests/**/*"
+
+user-interface:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "appointment/templates/**/*"
+          - "appointment/static/**/*"
+
+feature:
+  - head-branch: [ '^feature', 'feature' ]
+
+bug:
+  - head-branch: [ '^bug', 'bug' ]
+
+fix:
+  - head-branch: [ '^fix', 'fix' ]
+
+hotfix:
+  - head-branch: [ '^hotfix', 'hotfix' ]
+
+bugfix:
+  - head-branch: [ '^bugfix', 'bugfix' ]
+
+chore:
+  - head-branch: [ '^chore', 'chore' ]
+
+maintenance:
+  - head-branch: [ '^maintenance', 'maintenance' ]
+
+security-fixes:
+  - head-branch: [ '^security', 'security' ]
